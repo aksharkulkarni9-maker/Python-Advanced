@@ -1,0 +1,4 @@
+flet
+mutagen
+pygame-ce
+syncedlyrics
